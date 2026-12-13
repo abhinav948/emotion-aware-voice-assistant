@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.local
+turns.jsonl
+node_modules/
+.next/
+web/public/avatars/*.glb
+web/public/avatars/*.vrm
+tools/
+agent/models/
+*.log
+*.tsbuildinfo
+next-env.d.ts
